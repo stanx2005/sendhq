@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260">
+  <title>Email delivery event timeline</title>
+  <rect width="720" height="260" rx="18" fill="#eef3ff"/>
+  <g fill="none" stroke="#1839c9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M218 69h22m-7-7 7 7-7 7M467 69h22m-7-7 7 7-7 7"/>
+    <path d="M597 113v35H116v30m237-30v30m244-30v30"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="18" y="26" width="196" height="86" rx="12" fill="#fff" stroke="#b9c8f2" stroke-width="2"/>
+    <rect x="244" y="26" width="218" height="86" rx="12" fill="#fff" stroke="#b9c8f2" stroke-width="2"/>
+    <rect x="493" y="26" width="209" height="86" rx="12" fill="#1839c9"/>
+    <g font-size="28" font-weight="700">
+      <text x="116" y="64" fill="#101f57">Queued</text>
+      <text x="353" y="64" fill="#101f57">Sent</text>
+      <text x="597" y="80" fill="#fff">Feedback</text>
+    </g>
+    <g fill="#47515d" font-size="22" font-weight="510">
+      <text x="116" y="93">API accepted</text>
+      <text x="353" y="93">Provider accepted</text>
+    </g>
+    <g fill="#fff" stroke="#b9c8f2" stroke-width="2">
+      <rect x="18" y="178" width="196" height="56" rx="12"/>
+      <rect x="244" y="178" width="218" height="56" rx="12"/>
+      <rect x="493" y="178" width="209" height="56" rx="12"/>
+    </g>
+    <g fill="#101f57" font-size="27" font-weight="650">
+      <text x="116" y="215">Delivered</text>
+      <text x="353" y="215">Bounced</text>
+      <text x="597" y="215">Complained</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="232" viewBox="0 0 720 232">
+  <title>SendHQ MCP tool calls with send and read scopes</title>
+  <rect width="720" height="232" rx="18" fill="#eef3ff"/>
+  <g fill="none" stroke="#1839c9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M193 66h27m-7-7 7 7-7 7M502 66h27m-7-7 7 7-7 7M193 166h27m-7-7 7 7-7 7M502 166h27m-7-7 7 7-7 7"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <g fill="#fff" stroke="#b9c8f2" stroke-width="2">
+      <rect x="18" y="26" width="170" height="80" rx="12"/>
+      <rect x="534" y="26" width="168" height="80" rx="12"/>
+      <rect x="18" y="126" width="170" height="80" rx="12"/>
+      <rect x="534" y="126" width="168" height="80" rx="12"/>
+    </g>
+    <rect x="225" y="26" width="272" height="80" rx="12" fill="#1839c9"/>
+    <rect x="225" y="126" width="272" height="80" rx="12" fill="#1839c9"/>
+    <g fill="#101f57" font-size="25" font-weight="650">
+      <text x="103" y="75">Send key</text>
+      <text x="618" y="75">Message ID</text>
+      <text x="103" y="175">Read key</text>
+      <text x="618" y="175">Event history</text>
+    </g>
+    <g fill="#fff" font-family="ui-monospace, Menlo, monospace" font-size="25" font-weight="620">
+      <text x="361" y="75">send_email</text>
+      <text x="361" y="175">get_email_status</text>
+    </g>
+  </g>
+</svg>

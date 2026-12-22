@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260">
+  <title>The four records checked by the SendHQ.app Email DNS Checker</title>
+  <rect width="720" height="260" rx="18" fill="#eef3ff"/>
+  <g fill="#fff" stroke="#b9c8f2" stroke-width="2">
+    <rect x="18" y="18" width="332" height="104" rx="12"/>
+    <rect x="370" y="18" width="332" height="104" rx="12"/>
+    <rect x="18" y="138" width="332" height="104" rx="12"/>
+    <rect x="370" y="138" width="332" height="104" rx="12"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <g fill="#1839c9" font-size="31" font-weight="750">
+      <text x="40" y="59">SPF</text>
+      <text x="392" y="59">DKIM</text>
+      <text x="40" y="179">DMARC</text>
+      <text x="392" y="179">MX</text>
+    </g>
+    <g fill="#101f57" font-size="26" font-weight="560">
+      <text x="40" y="95">Authorized senders</text>
+      <text x="392" y="95">Public verification key</text>
+      <text x="40" y="215">From-domain policy</text>
+      <text x="392" y="215">Inbound mail routing</text>
+    </g>
+  </g>
+</svg>
